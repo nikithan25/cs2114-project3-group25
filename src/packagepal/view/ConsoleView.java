@@ -131,4 +131,14 @@ public class ConsoleView
             showError("Please enter yes or no.");
         }
     }
+    /**
+     * Creates a ConsoleView with a provided Scanner.
+     * This allows input to be tested.
+     *
+     * @param scanner the Scanner used for input
+     */
+    public ConsoleView(Scanner scanner)
+    {
+        this.scanner = scanner;
+    }
 }
