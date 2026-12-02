@@ -1,0 +1,42 @@
+Nikitha Nivas 
+
+One of the biggest changes from the spec was how many classes 
+would change from us implementing the priority handling. I
+thought that only the PickupQueue and PickupRequest classes
+would change, but we also had to change the Mailroom class,
+along with the classes in the View and Controller. 
+
+At the beginning of the semester, I thought "separation of
+concerns meant having separate classes, with similar methods in
+each class. Now, I see it as making sure each class has its
+own responsibility and clear role. For example, for our project, 
+the Model class handles the actual logic, the Controller connects 
+the Model and View classes, and the View class handles the input
+and output. 
+
+MVC was helpful because everyone could work on their own tasks
+without relying on each other. However, this caused problems 
+when pulling each other's code and trying to connect everything
+together. 
+
+The priority feature showed me how important it is to plan 
+things out before writing code. Implementing the priority
+handling feature caused our code to break a lot, so I learned 
+the importance of planning things out. If I started this 
+project again, I would talk with my teammates 
+and make sure we all agree on things like method names, 
+parameters and just other connections earlier. 
+
+The MVC felt like extra work at times because a single action
+had to run all three of the classes to work. However, I realized 
+that the MVC structure made it easier to write and test the code, 
+because it was a clean structure. 
+
+My use of GenAI changed a lot throughout the three projects. For
+Project 1, I mainly used it for debugging and to understand 
+concepts. In the later projects, I used GenAI to help me
+structure my classes, debugging, and for brainstorming. For
+this project, I used it for brainstorming, fixing compilation
+errors, to structure my classes, and to make sure we meet the 
+project requirements.
+
